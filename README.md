@@ -1,4 +1,4 @@
-### Halaman awal
+<img width="412" height="811" alt="image" src="https://github.com/user-attachments/assets/64de357a-5ba2-4482-8dcb-f7e15c52c441" />### Halaman awal
 <img width="633" height="836" alt="image" src="https://github.com/user-attachments/assets/71746010-40cb-4e80-8e0a-a43ff02ca476" />
 
 ### Halaman Tambah Siswa
@@ -12,4 +12,12 @@
 
 ### Bukti data masuk ke MySQL
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a698457d-6182-4c94-9d06-30eb824ab36b" />
+
+### Detail Siswa 
+<img width="412" height="811" alt="image" src="https://github.com/user-attachments/assets/1cee5a03-b024-4108-a383-1bcf49749b97" />
+
+### Edit Siswa
+<img width="423" height="811" alt="image" src="https://github.com/user-attachments/assets/d5edb665-8e13-4598-9d08-56d96b7b477c" />
+
+
 
