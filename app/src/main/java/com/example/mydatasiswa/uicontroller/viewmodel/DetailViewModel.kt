@@ -30,4 +30,12 @@ class DetailViewModel(
     private val repositoryDataSiswa: RepositoryDataSiswa
 ) : ViewModel() {
 
-}
+    private val idSiswa: Int = checkNotNull(savedStateHandle[DestinasiDetail.itemIdArg as String])
+
+    var statusUIDetail: StatusUIDetail by mutableStateOf(StatusUIDetail.Loading)
+        private set
+
+    init {
+        getSatuSiswa()
+    }
+
