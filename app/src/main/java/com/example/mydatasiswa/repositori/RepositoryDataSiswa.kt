@@ -5,5 +5,5 @@ import com.example.mydatasiswa.modeldata.DataSiswa
 
 interface RepositoryDataSiswa {
     suspend fun getDataSiswa(): List<DataSiswa>
-   
+
 }
