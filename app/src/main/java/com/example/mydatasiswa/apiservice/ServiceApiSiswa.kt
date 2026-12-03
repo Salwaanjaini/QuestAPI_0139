@@ -11,5 +11,8 @@ import retrofit2.http.Query
 
 interface ServiceApiSiswa {
 
+    @GET("bacaTeman.php")
+    suspend fun getSiswa(): List<DataSiswa>
 
+   
 }
